@@ -9,7 +9,7 @@
   <!-- Dynamic Version Badge (Release / Git Tag) -->
   <rect x="237" y="23" width="161" height="22" rx="11" fill="#21160A" stroke="#422B11" stroke-width="1"/>
   <circle cx="249" cy="34" r="3" fill="#FBBF24"/>
-  <text x="258" y="37.5" fill="#FBBF24" font-family="'JetBrains Mono', 'Geist Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.4">ANDROID · v1.3.0-beta</text>
+  <text x="258" y="37.5" fill="#FBBF24" font-family="'JetBrains Mono', 'Geist Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.4">ANDROID · v1.3.1-beta</text>
 
   <!-- Title & External Arrow -->
   <text x="20" y="76" fill="#FAFAFA" font-family="'SF Pro Display', 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.3">Recompress-Bypass</text>
@@ -34,5 +34,5 @@
     <path d="M 5 1.5 L 5 8.5 M 2.2 6 L 5 8.8 L 7.8 6"/>
     <line x1="1.5" y1="11" x2="8.5" y2="11"/>
   </g>
-  <text x="398" y="159" fill="#FAFAFA" font-family="'JetBrains Mono', 'Geist Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" text-anchor="end">61 DL</text>
+  <text x="398" y="159" fill="#FAFAFA" font-family="'JetBrains Mono', 'Geist Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" text-anchor="end">86 DL</text>
 </svg>

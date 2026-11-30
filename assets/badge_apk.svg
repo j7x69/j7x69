@@ -4,5 +4,5 @@
     <path d="M 5 1 L 5 8 M 2.3 5.5 L 5 8.3 L 7.7 5.5"/>
     <line x1="1.5" y1="11" x2="8.5" y2="11"/>
   </g>
-  <text x="28" y="19" fill="#A1A1AA" font-family="'JetBrains Mono', 'Geist Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">Android APK · <tspan fill="#FAFAFA" font-weight="600">Recompress v1.3.0-beta</tspan></text>
+  <text x="28" y="19" fill="#A1A1AA" font-family="'JetBrains Mono', 'Geist Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">Android APK · <tspan fill="#FAFAFA" font-weight="600">Recompress v1.3.1-beta</tspan></text>
 </svg>
