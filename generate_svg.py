@@ -43,7 +43,7 @@ DEFAULT_METRICS = {
     "recompress_bypass": {
         "stars": 3,
         "downloads": 7,
-        "version": "v1.2.5",
+        "version": "v1.3.7",
     },
 }
 
@@ -151,10 +151,10 @@ def fetch_profile_metrics():
         total_downloads += repo_dl
 
         lower_name = repo_name.lower()
-        if lower_name == "preservespitchyt":
+        if lower_name in ("cassette-pitch", "cassettepitch", "preservespitchyt"):
             preserves_info["stars"] = stars
             preserves_info["downloads"] = repo_dl
-        elif lower_name in ("recompress-bypass", "recompressbypass"):
+        elif lower_name in ("jxstudio", "jx-studio", "recompress-bypass", "recompressbypass"):
             found_recompress = True
             recompress_info["stars"] = stars
             recompress_info["downloads"] = repo_dl
@@ -162,20 +162,20 @@ def fetch_profile_metrics():
                 USERNAME,
                 repo_name,
                 releases=releases,
-                fallback=recompress_info.get("version", "v1.2.5"),
+                fallback=recompress_info.get("version", "v1.3.7"),
             )
 
     if not found_recompress:
-        direct_repo = fetch_api(f"https://api.github.com/repos/{USERNAME}/Recompress-Bypass")
+        direct_repo = fetch_api(f"https://api.github.com/repos/{USERNAME}/JxStudio")
         if isinstance(direct_repo, dict) and "stargazers_count" in direct_repo:
-            releases = fetch_api(f"https://api.github.com/repos/{USERNAME}/Recompress-Bypass/releases?per_page=100")
+            releases = fetch_api(f"https://api.github.com/repos/{USERNAME}/JxStudio/releases?per_page=100")
             recompress_info["stars"] = int(direct_repo.get("stargazers_count", 0))
             recompress_info["downloads"] = sum_release_downloads(releases)
             recompress_info["version"] = resolve_repo_version(
                 USERNAME,
-                "Recompress-Bypass",
+                "JxStudio",
                 releases=releases,
-                fallback=recompress_info.get("version", "v1.2.5"),
+                fallback=recompress_info.get("version", "v1.3.7"),
             )
 
     metrics = {
@@ -335,17 +335,17 @@ def generate_preservespitch_card(info):
   <text x="274" y="37.5" fill="#34D399" font-family="{t['font_mono']}" font-size="9.5" font-weight="600" letter-spacing="0.4">CHROME STORE · LIVE</text>
 
   <!-- Title & External Arrow -->
-  <text x="20" y="76" fill="{t['text_primary']}" font-family="{t['font_sans']}" font-size="18" font-weight="700" letter-spacing="-0.3">PreservesPitchYT</text>
+  <text x="20" y="76" fill="{t['text_primary']}" font-family="{t['font_sans']}" font-size="18" font-weight="700" letter-spacing="-0.3">Cassette Pitch</text>
   <path d="M 388 72 L 396 64 M 390 64 L 396 64 L 396 70" stroke="{t['text_muted']}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 
   <!-- Technical Summary -->
-  <text x="20" y="100" fill="{t['text_secondary']}" font-family="{t['font_sans']}" font-size="12.5">Manifest V3 extension unlocking proportional analog pitch</text>
-  <text x="20" y="119" fill="{t['text_secondary']}" font-family="{t['font_sans']}" font-size="12.5">shifting (preservesPitch = false) on YouTube HTML5 video.</text>
+  <text x="20" y="100" fill="{t['text_secondary']}" font-family="{t['font_sans']}" font-size="12.5">Analog tape pitch shifting, WSOLA AudioWorklet transpose,</text>
+  <text x="20" y="119" fill="{t['text_secondary']}" font-family="{t['font_sans']}" font-size="12.5">and live Tap BPM for YouTube &amp; YouTube Music.</text>
 
   <!-- Bottom Metadata Bar -->
   <line x1="1" y1="138.5" x2="417" y2="138.5" stroke="{t['border_subtle']}" stroke-width="1"/>
   <circle cx="25" cy="155" r="4" fill="#F7DF1E"/>
-  <text x="35" y="159" fill="{t['text_secondary']}" font-family="{t['font_mono']}" font-size="10.5" font-weight="500">JavaScript · Manifest V3</text>
+  <text x="35" y="159" fill="{t['text_secondary']}" font-family="{t['font_mono']}" font-size="10.5" font-weight="500">JavaScript · AudioWorklet · MV3</text>
 
   <!-- Right Stats -->
   <polygon points="{star_poly}" fill="{t['accent_amber']}"/>
@@ -389,17 +389,17 @@ def generate_recompress_card(info):
   <text x="{pill_x + 21}" y="37.5" fill="{t['accent_amber']}" font-family="{t['font_mono']}" font-size="9.5" font-weight="600" letter-spacing="0.4">{pill_label}</text>
 
   <!-- Title & External Arrow -->
-  <text x="20" y="76" fill="{t['text_primary']}" font-family="{t['font_sans']}" font-size="18" font-weight="700" letter-spacing="-0.3">Recompress-Bypass</text>
+  <text x="20" y="76" fill="{t['text_primary']}" font-family="{t['font_sans']}" font-size="18" font-weight="700" letter-spacing="-0.3">JxStudio</text>
   <path d="M 388 72 L 396 64 M 390 64 L 396 64 L 396 70" stroke="{t['text_muted']}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 
   <!-- Technical Summary -->
-  <text x="20" y="100" fill="{t['text_secondary']}" font-family="{t['font_sans']}" font-size="12.5">Native Android container conditioner remuxing MP4 streams</text>
-  <text x="20" y="119" fill="{t['text_secondary']}" font-family="{t['font_sans']}" font-size="12.5">at the binary layer to preserve 2K/4K 60FPS visual fidelity.</text>
+  <text x="20" y="100" fill="{t['text_secondary']}" font-family="{t['font_sans']}" font-size="12.5">Native Android media studio with Rust JNI MP4 conditioning,</text>
+  <text x="20" y="119" fill="{t['text_secondary']}" font-family="{t['font_sans']}" font-size="12.5">1,800+ site downloader, and Media3 hardware VBR encoding.</text>
 
   <!-- Bottom Metadata Bar: Language + Live Stars + Cumulative Release Downloads -->
   <line x1="1" y1="138.5" x2="417" y2="138.5" stroke="{t['border_subtle']}" stroke-width="1"/>
   <circle cx="25" cy="155" r="4" fill="#A97BFF"/>
-  <text x="35" y="159" fill="{t['text_secondary']}" font-family="{t['font_mono']}" font-size="10.5" font-weight="500">Kotlin · Compose</text>
+  <text x="35" y="159" fill="{t['text_secondary']}" font-family="{t['font_mono']}" font-size="10.5" font-weight="500">Rust JNI · Kotlin · Compose</text>
 
   <!-- Stars -->
   <polygon points="{star_poly}" fill="{t['accent_amber']}"/>
@@ -450,7 +450,7 @@ def generate_action_badges(recompress_version):
         return int(28 + (len(prefix) + len(strong)) * 6.45 + 14)
 
     # 1. Chrome Web Store Badge
-    s_prefix, s_strong = "Chrome Store · ", "PreservesPitchYT"
+    s_prefix, s_strong = "Chrome Store · ", "Cassette Pitch"
     s_width = calc_pill_width(s_prefix, s_strong)
     store_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{s_width}" height="30" viewBox="0 0 {s_width} 30" fill="none">
   <rect x="0.5" y="0.5" width="{s_width - 1}" height="29" rx="6" fill="{t['bg_card']}" stroke="{t['border']}" stroke-width="1"/>
@@ -460,9 +460,9 @@ def generate_action_badges(recompress_version):
 </svg>"""
     write_svg("badge_store.svg", store_svg)
 
-    # 2. Recompress-Bypass APK Release Badge (with dynamic tag version)
+    # 2. JxStudio APK Release Badge (with dynamic tag version)
     apk_label_prefix = "Android APK · "
-    apk_label_strong = f"Recompress {ver}"
+    apk_label_strong = f"JxStudio {ver}"
     apk_width = calc_pill_width(apk_label_prefix, apk_label_strong)
     apk_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{apk_width}" height="30" viewBox="0 0 {apk_width} 30" fill="none">
   <rect x="0.5" y="0.5" width="{apk_width - 1}" height="29" rx="6" fill="{t['bg_card']}" stroke="{t['border']}" stroke-width="1"/>
@@ -549,5 +549,5 @@ if __name__ == "__main__":
         f"Stars={resolved['total_stars']}, "
         f"Downloads={resolved['total_downloads']}, "
         f"Repos={resolved['public_repos']}, "
-        f"Recompress={resolved['recompress_bypass']}"
+        f"JxStudio={resolved['recompress_bypass']}"
     )

@@ -12,17 +12,17 @@
   <text x="290" y="37.5" fill="#FBBF24" font-family="'JetBrains Mono', 'Geist Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.4">ANDROID · v1.3.7</text>
 
   <!-- Title & External Arrow -->
-  <text x="20" y="76" fill="#FAFAFA" font-family="'SF Pro Display', 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.3">Recompress-Bypass</text>
+  <text x="20" y="76" fill="#FAFAFA" font-family="'SF Pro Display', 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.3">JxStudio</text>
   <path d="M 388 72 L 396 64 M 390 64 L 396 64 L 396 70" stroke="#71717A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 
   <!-- Technical Summary -->
-  <text x="20" y="100" fill="#A1A1AA" font-family="'SF Pro Display', 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Native Android container conditioner remuxing MP4 streams</text>
-  <text x="20" y="119" fill="#A1A1AA" font-family="'SF Pro Display', 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">at the binary layer to preserve 2K/4K 60FPS visual fidelity.</text>
+  <text x="20" y="100" fill="#A1A1AA" font-family="'SF Pro Display', 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Native Android media studio with Rust JNI MP4 conditioning,</text>
+  <text x="20" y="119" fill="#A1A1AA" font-family="'SF Pro Display', 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">1,800+ site downloader, and Media3 hardware VBR encoding.</text>
 
   <!-- Bottom Metadata Bar: Language + Live Stars + Cumulative Release Downloads -->
   <line x1="1" y1="138.5" x2="417" y2="138.5" stroke="#1C1C21" stroke-width="1"/>
   <circle cx="25" cy="155" r="4" fill="#A97BFF"/>
-  <text x="35" y="159" fill="#A1A1AA" font-family="'JetBrains Mono', 'Geist Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">Kotlin · Compose</text>
+  <text x="35" y="159" fill="#A1A1AA" font-family="'JetBrains Mono', 'Geist Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">Rust JNI · Kotlin · Compose</text>
 
   <!-- Stars -->
   <polygon points="311.45,149.30 312.62,152.89 316.40,152.89 313.34,155.11 314.51,158.71 311.45,156.49 308.39,158.71 309.56,155.11 306.50,152.89 310.28,152.89" fill="#FBBF24"/>

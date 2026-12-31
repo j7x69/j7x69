@@ -4,10 +4,10 @@
 
 <div align="center">
   <a href="https://chromewebstore.google.com/detail/preservespitch-yt/lfkbicpjobfdknmmaggfammfnieigpji">
-    <img src="./assets/badge_store.svg" alt="Chrome Web Store — PreservesPitchYT" />
+    <img src="./assets/badge_store.svg" alt="Chrome Web Store — Cassette Pitch" />
   </a>&nbsp;
-  <a href="https://github.com/j7x69/Recompress-Bypass/releases/latest">
-    <img src="./assets/badge_apk.svg" alt="Latest Android APK — Recompress-Bypass" />
+  <a href="https://github.com/j7x69/JxStudio/releases/latest">
+    <img src="./assets/badge_apk.svg" alt="Latest Android APK — JxStudio" />
   </a>&nbsp;
   <a href="https://discord.gg/JQwn7KJnV">
     <img src="./assets/badge_discord.svg" alt="Discord — Join Server" />
@@ -17,7 +17,7 @@
 <br/>
 
 <div align="center">
-  <a href="https://github.com/j7x69/PreservesPitchYT"><img src="./assets/project_preservespitch.svg" width="49%" alt="PreservesPitchYT — Manifest V3 Chrome Extension" /></a>&nbsp;<a href="https://github.com/j7x69/Recompress-Bypass"><img src="./assets/project_recompress.svg" width="49%" alt="Recompress-Bypass — Native Android Media Container Conditioner" /></a>
+  <a href="https://github.com/j7x69/Cassette-Pitch"><img src="./assets/project_preservespitch.svg" width="49%" alt="Cassette Pitch — Chrome Extension for YouTube & YouTube Music" /></a>&nbsp;<a href="https://github.com/j7x69/JxStudio"><img src="./assets/project_recompress.svg" width="49%" alt="JxStudio — Native Android Media Studio" /></a>
 </div>
 
 <div align="center">
